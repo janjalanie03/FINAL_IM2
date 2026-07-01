@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f7f8fb;
+    color: #212121;
+}
+a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 24px;
+    background: #1a73e8;
+    color: #fff;
+}
+.navbar .brand {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+.navbar .links a {
+    margin-left: 18px;
+    color: #fff;
+}
+.container {
+    max-width: 980px;
+    margin: 24px auto;
+    padding: 0 18px;
+}
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.05);
+    margin-bottom: 24px;
+}
+.page-title {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+.form-group {
+    margin-bottom: 16px;
+}
+.form-control,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d7dde7;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+button,
+.btn,
+.btn-secondary {
+    display: inline-block;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+button,
+.btn-primary {
+    background: #1a73e8;
+    color: #fff;
+}
+.btn-secondary {
+    background: #4a5568;
+    color: #fff;
+}
+.btn-danger {
+    background: #d32f2f;
+    color: #fff;
+}
+.btn + .btn,
+.btn + a,
+a + .btn {
+    margin-left: 10px;
+}
+.alert {
+    padding: 14px 16px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+.alert-error {
+    background: #ffe7e7;
+    color: #9b1c1c;
+    border: 1px solid #f0b8b8;
+}
+.alert-success {
+    background: #eaf7ea;
+    color: #1f6b1f;
+    border: 1px solid #b8e0b8;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+}
+th,
+td {
+    text-align: left;
+    padding: 14px 12px;
+    border-bottom: 1px solid #e0e6ef;
+}
+th {
+    background: #f4f7fb;
+}
+.actions a {
+    margin-right: 10px;
+}
+.page-footer {
+    text-align: center;
+    color: #59606a;
+    margin: 40px 0 16px;
+}
+.search-block {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+.search-block input {
+    flex: 1;
+}
